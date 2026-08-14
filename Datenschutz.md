@@ -15,7 +15,6 @@ etwa **einmal täglich** (Details zur Abruf-Frequenz und Retry-Logik siehe
 
 - IP-Adresse
 - User-Agent
-- Zeitpunkt der Anfrage
 
 ## Was Home Assistant nicht verlässt
 
