@@ -1,13 +1,11 @@
-# API & EVU
-
 > [!TIP]
 > Diese Seite richtet sich an **smartENERGY** als EVU und Betreiber der Strompreis-API nicht an Endanwender der Integration.
 
-## Was ist Home Assistant?
+# Was ist Home Assistant?
 
 [Home Assistant](https://www.home-assistant.io/) ist eine quelloffene Heimautomatisierungsplattform. Anders als bei einem klassischen Cloud-Dienst betreibt jede Nutzerin und jeder Nutzer eine **eigene, lokale Instanz** – typischerweise auf einem Raspberry Pi oder Mini-PC im eigenen Haushalt. Es gibt keine zentrale Instanz eines Anbieters, die stellvertretend für alle Installationen Daten abruft: Jede Installation ruft die Tarifpreis-API unabhängig und eigenständig auf.
 
-## Was diese Integration tut
+# Was diese Integration tut
 
 **smartENERGY Strompreishelfer** ist eine Community-Integration (installiert über [HACS](https://hacs.xyz/)). Sie bildet je nach Wahl der Nutzerin/des Nutzers **smartTIMES** oder **smartCONTROL** in Home Assistant als Preis-Sensoren ab – inklusive der üblichen variablen Nebenkosten (Steuern, Abgaben, Netzentgelte). Zusätzlich stellt sie je Verbraucher einen „Günstige Stunde“-Sensor bereit, den Nutzerinnen und Nutzer typischerweise per Automatisierung nutzen, um Lasten wie Boiler oder Wallbox gezielt in günstige Preisfenster zu schalten.
 
@@ -22,7 +20,7 @@ Viele unabhängige Home-Assistant-Instanzen folgen demselben öffentlichen Preis
 
 Die Glättung passiert vollständig lokal in Home Assistant: Weder smartENERGY noch der Maintainer dieser Integration erhalten eine Rückmeldung, welche Haushalte wann tatsächlich schalten (siehe [Datenschutz](Datenschutz)).
 
-## Anfragemuster
+# Anfragemuster
 
 Weil jede Home-Assistant-Instanz unabhängig und lokal läuft, kommt der Traffic dieser Integration von vielen verschiedenen, üblicherweise privaten IP-Adressen verteilt über den Tag – nicht konzentriert von einem zentralen Server. Gesteuert wird das über `custom_components/smartenergy/coordinator.py` (`_needs_fetch`, `_retry_delay`, `_fetch_allowed`). Pro Instanz gilt:
 
@@ -44,6 +42,5 @@ Beispiel: `HomeAssistant-Strompreishelfer/2.1.2 (+https://github.com/da-sa-li/HA
 
 Damit lässt sich der Traffic dieser Integration in den Server-Logs eindeutig von anderem Traffic unterscheiden.
 
-## Kontakt
-
-Bei Auffälligkeiten (Rate-Limiting, Blocking, Fragen zum Traffic-Muster) bitte über ein [GitHub Issue](https://github.com/da-sa-li/HA-smartenergy-Tarif/issues) melden.
+> [!IMPORTANT]
+> Bei Auffälligkeiten (Rate-Limiting, Blocking, Fragen zum Traffic-Muster) bitte über ein [GitHub Issue](https://github.com/da-sa-li/HA-smartenergy-Tarif/issues) melden.

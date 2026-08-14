@@ -1,6 +1,4 @@
-# Automatisierungsbeispiele
-
-## Verbraucher in günstigen Stunden schalten
+# Verbraucher in günstigen Stunden schalten
 
 Den „Günstige Stunde“-Binary-Sensor als Auslöser nutzen, um einen Verbraucher
 (z. B. Boiler oder Wallbox) genau dann ein- bzw. auszuschalten, wenn der
@@ -22,7 +20,7 @@ automation:
 > die Automatisierung muss nichts weiter berücksichtigen. Details dazu unter
 > [Sensoren und Attribute](Sensoren-und-Attribute#binary-sensor-günstige-stunde).
 
-## Gesamtpreis im Energie-Dashboard hinterlegen
+# Gesamtpreis im Energie-Dashboard hinterlegen
 
 Der `…_gesamtpreis_eur_kwh`-Sensor liefert den Preis bereits in **EUR/kWh**
 inkl. aller variablen Nebenkosten und eignet sich damit direkt als

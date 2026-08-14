@@ -1,10 +1,8 @@
-# Netzentgelte und Nebenkosten
-
 Der **Gesamtpreis**-Sensor (`…_gesamtpreis_eur_kwh`) addiert zum reinen Arbeitspreis alle in Österreich anfallenden variablen Nebenkosten. Diese Seite erklärt, woraus sich der Gesamtpreis zusammensetzt.
 
 > Alle Nebenkosten werden **netto** verrechnet; die **USt. (20 %)** wird einmal am Ende auf die **Summe** angewendet – nicht auf jede Position einzeln.
 
-## Bundeseinheitliche Steuern und Abgaben
+# Bundeseinheitliche Steuern und Abgaben
 
 | Position | Satz (netto) | Hinweis |
 |---|---|---|
@@ -13,7 +11,7 @@ Der **Gesamtpreis**-Sensor (`…_gesamtpreis_eur_kwh`) addiert zum reinen Arbeit
 
 Diese Sätze gelten unabhängig vom Netzgebiet und sind in der Integration als datierte Tabelle hinterlegt – künftige Satzänderungen (z. B. die Elektrizitätsabgabe ab 2027) greifen automatisch, ohne dass ein Integrations-Update nötig ist.
 
-## Netzgebietsabhängige Netzentgelte
+# Netzgebietsabhängige Netzentgelte
 
 Für das bei der Einrichtung gewählte **Netzgebiet** werden die per-kWh-[Netzentgelte](https://www.e-control.at/industrie/strom/strompreis/systemnutzungsentgelte) auf **Netzebene 7** mit **Viertelstundenmessung (IME)** in der Tarifvariante **ohne Leistungsmessung** („nicht gemessene Leistung“) berücksichtigt:
 
@@ -22,20 +20,20 @@ Für das bei der Einrichtung gewählte **Netzgebiet** werden die per-kWh-[Netzen
 
 „Kein Netzgebiet“ lässt beide Positionen weg. Das korrekte Netzgebiet steht im **Netzzugangsvertrag** des Netzbetreibers.
 
-### :label: Sommer-Nieder-Arbeitspreis (SNAP)
+## :label: Sommer-Nieder-Arbeitspreis (SNAP)
 
 Der **[Sommer-Nieder-Arbeitspreis (SNAP)](https://www.e-control.at/sommer-nieder-arbeitspreis)** senkt den Netz-Arbeitspreis vom **1. April bis 30. September**, täglich von **10:00–16:00 Uhr**, um **20 %**. Das Attribut `snap_active` am Gesamtpreis-Sensor zeigt, ob er gerade gilt.
 
 > Der **Netznutzungs-Leistungspreis** (Kapazitätsentgelt, €/kW nach Spitzenlast) wird **nicht** eingerechnet – er ist keine ct/kWh-Größe.
 
-## smartCONTROL: Abwicklungsgebühr
+# smartCONTROL: Abwicklungsgebühr
 
 Bei **smartCONTROL** kommt zusätzlich die **Abwicklungsgebühr** (1,2 ct/kWh netto / 1,44 ct/kWh brutto) hinzu. Sie folgt derselben Netto-Konvention und erscheint als eigene Position `handling_fee`.
 
-## Aufschlüsselung als Sensor-Attribute
+# Aufschlüsselung als Sensor-Attribute
 
 Der Gesamtpreis-Sensor liefert die Zusammensetzung zusätzlich als Attribute (`working_price_ct_kwh`, `surcharges_ct_kwh`, `surcharges_total_ct_kwh`, …) – die vollständige Referenz steht unter [Sensoren und Attribute](Sensoren-und-Attribute#gesamtpreis-sensor).
 
-## Jährliche Aktualisierung
+# Jährliche Aktualisierung
 
 Netzentgelte (und der Förderbeitrag) ändern sich **jährlich**. Die in der Integration hinterlegten Werte sind **„Stand 2026“** – bei Änderungen zum Jahreswechsel braucht es ein Integrations-Update.
