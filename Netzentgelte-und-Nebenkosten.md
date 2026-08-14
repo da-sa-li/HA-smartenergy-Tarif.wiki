@@ -8,10 +8,8 @@ Der **Gesamtpreis**-Sensor (`…_gesamtpreis_eur_kwh`) addiert zum reinen Arbeit
 
 | Position | Satz (netto) | Hinweis |
 |---|---|---|
-| [Elektrizitätsabgabe](https://www.usp.gv.at/themen/steuern-finanzen/weitere-steuern-und-abgaben/verbrauchsteuern_und_energieabgaben/elektrizitaetsabgabe.html) | 1,5 ct/kWh [^1] | Elektrizitätsabgabegesetz, BGBl. Nr. 201/1996 |
+| [Elektrizitätsabgabe](https://www.usp.gv.at/themen/steuern-finanzen/weitere-steuern-und-abgaben/verbrauchsteuern_und_energieabgaben/elektrizitaetsabgabe.html) | 1,5 ct/kWh (**bis 31.12.2026 auf 0,1 ct/kWh gesenkt**, ab 01.01.2027 wieder Regelsatz) | Elektrizitätsabgabegesetz, BGBl. Nr. 201/1996 |
 | [Erneuerbaren-Förderbeitrag](https://www.e-control.at/konsumenten/oekostrom-foerdersystem) | 0,62 ct/kWh | Erneuerbaren-Förderbeitragsverordnung 2026, BGBl. II Nr. 301/2025 |
-
-[^1]: **bis 31.12.2026 auf 0,1 ct/kWh gesenkt**, ab 01.01.2027 wieder Regelsatz
 
 Diese Sätze gelten unabhängig vom Netzgebiet und sind in der Integration als datierte Tabelle hinterlegt – künftige Satzänderungen (z. B. die Elektrizitätsabgabe ab 2027) greifen automatisch, ohne dass ein
 Integrations-Update nötig ist.
