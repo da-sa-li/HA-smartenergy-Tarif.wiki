@@ -1,6 +1,7 @@
 # API & EVU
 
-Diese Seite richtet sich an **smartENERGY** – als EVU und Betreiber der Strompreis-API – nicht an Endanwender der Integration.
+> [!TIP]
+> Diese Seite richtet sich an **smartENERGY** als EVU und Betreiber der Strompreis-API nicht an Endanwender der Integration.
 
 ## Was ist Home Assistant?
 

@@ -1,3 +1,4 @@
+> [!NOTE]
 > Community-Projekt, keine Verbindung zu smartENERGY oder der Energie Steiermark Kunden GmbH.
 
 # smartENERGY Strompreishelfer – Wiki
@@ -11,7 +12,7 @@ Installation, Ersteinrichtung und eine kurze Sensor-Übersicht stehen im **[READ
 - **[Sensoren und Attribute](Sensoren-und-Attribute)** – vollständige Referenz aller Entitäten und ihrer Attribute
 - **[Automatisierungsbeispiele](Automatisierungsbeispiele)** – Verbraucher in günstigen Stunden schalten, Gesamtpreis im Energie-Dashboard hinterlegen
 - **[Fehlerbehebung](Fehlerbehebung)** – Lösungen für die häufigsten Probleme
-- **[API-EVU](API-EVU)** – technische Informationen für den Betreiber der smartENERGY (Anfragehäufigkeit, User-Agent, Traffic-Muster); richtet sich nicht an Endanwender
+- **[API/EVU](API-EVU)** – technische Informationen für smartENERGY (Anfragehäufigkeit, User-Agent, Traffic-Muster); richtet sich nicht an Endanwender
 
 ## Mitmachen
 

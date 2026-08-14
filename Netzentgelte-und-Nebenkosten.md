@@ -8,11 +8,10 @@ Der **Gesamtpreis**-Sensor (`…_gesamtpreis_eur_kwh`) addiert zum reinen Arbeit
 
 | Position | Satz (netto) | Hinweis |
 |---|---|---|
-| [Elektrizitätsabgabe](https://www.usp.gv.at/themen/steuern-finanzen/weitere-steuern-und-abgaben/verbrauchsteuern_und_energieabgaben/elektrizitaetsabgabe.html) | 1,5 ct/kWh (**bis 31.12.2026 auf 0,1 ct/kWh gesenkt**, ab 01.01.2027 wieder Regelsatz) | Elektrizitätsabgabegesetz, BGBl. Nr. 201/1996 |
+| [Elektrizitätsabgabe](https://www.usp.gv.at/themen/steuern-finanzen/weitere-steuern-und-abgaben/verbrauchsteuern_und_energieabgaben/elektrizitaetsabgabe.html) | 1,5 ct/kWh (:label: **bis 31.12.2026 auf 0,1 ct/kWh gesenkt**, ab 01.01.2027 wieder Regelsatz) | Elektrizitätsabgabegesetz, BGBl. Nr. 201/1996 |
 | [Erneuerbaren-Förderbeitrag](https://www.e-control.at/konsumenten/oekostrom-foerdersystem) | 0,62 ct/kWh | Erneuerbaren-Förderbeitragsverordnung 2026, BGBl. II Nr. 301/2025 |
 
-Diese Sätze gelten unabhängig vom Netzgebiet und sind in der Integration als datierte Tabelle hinterlegt – künftige Satzänderungen (z. B. die Elektrizitätsabgabe ab 2027) greifen automatisch, ohne dass ein
-Integrations-Update nötig ist.
+Diese Sätze gelten unabhängig vom Netzgebiet und sind in der Integration als datierte Tabelle hinterlegt – künftige Satzänderungen (z. B. die Elektrizitätsabgabe ab 2027) greifen automatisch, ohne dass ein Integrations-Update nötig ist.
 
 ## Netzgebietsabhängige Netzentgelte
 
@@ -21,9 +20,9 @@ Für das bei der Einrichtung gewählte **Netzgebiet** werden die per-kWh-[Netzen
 - **Netznutzungsentgelt-Arbeitspreis** (normal bzw. im SNAP-Fenster reduziert)
 - **Netzverlustentgelt** (konstant)
 
-„Kein Netzgebiet“ lässt beide Positionen weg – der Gesamtpreis fällt dann zu niedrig aus. Das korrekte Netzgebiet steht im **Netzzugangsvertrag** des Netzbetreibers.
+„Kein Netzgebiet“ lässt beide Positionen weg. Das korrekte Netzgebiet steht im **Netzzugangsvertrag** des Netzbetreibers.
 
-### Sommer-Nieder-Arbeitspreis (SNAP)
+### :label: Sommer-Nieder-Arbeitspreis (SNAP)
 
 Der **[Sommer-Nieder-Arbeitspreis (SNAP)](https://www.e-control.at/sommer-nieder-arbeitspreis)** senkt den Netz-Arbeitspreis vom **1. April bis 30. September**, täglich von **10:00–16:00 Uhr**, um **20 %**. Das Attribut `snap_active` am Gesamtpreis-Sensor zeigt, ob er gerade gilt.
 
