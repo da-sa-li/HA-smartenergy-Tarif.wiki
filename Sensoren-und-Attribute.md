@@ -1,4 +1,4 @@
-
+> [!NOTE]
 > Die Entitäts-IDs beginnen mit dem gewählten Tarif – `smarttimes_…` bzw. `smartcontrol_…`. Die Beispiele unten zeigen den smartTIMES-Fall.
 
 # Übersicht
@@ -37,7 +37,7 @@ Dieser Sensor ist `on` während der **günstigsten Stunden des Tages nach Gesamt
 Die **Auswahllogik** (`cheap_mode`) legt fest, *wie* die günstigen Stunden bestimmt werden:
 
 - **Günstigste Einzelstunden** (`individual`, Standard): die billigsten Intervalle des Tages – sie dürfen über den Tag verteilt (zerteilt) sein. Teilen sich mehrere Intervalle denselben Grenzpreis, werden alle davon markiert.
-- **Zusammenhängender Block** (`consecutive`): das günstigste *lückenlose* Zeitfenster aus `cheap_hours` „am Stück“ – für Geräte, deren Laufzeit nicht unterbrochen werden darf (Waschmaschine, Geschirrspüler). Grenzt direkt vor oder nach dem Block ein Intervall mit demselben Grenzpreis an, wird der Block bei Gleichstand zusammenhängend verlängert.
+- **Zusammenhängender Block** (`consecutive`): das günstigste *lückenlose* Zeitfenster aus `cheap_hours` „am Stück“ – für Geräte, deren Laufzeit nicht unterbrochen werden darf (Waschmaschine, Geschirrspüler). Ob der Block verlängert verlängert werden darf, hängt von der Konfiguration ab.
 
 **Last-Glättung (Jitter):** Damit nicht alle Verbraucher gleichzeitig schalten und Lastspitzen erzeugen, verschiebt jeder Sensor seine Schaltflanken um einen kleinen, je Sensor stabilen Versatz (Einschalten bis +10 min). An gleichstandsbedingt verlängerten Blockenden wird das Ausschalten **rückwärts** gelegt ([−600 s, 0 s]), um nicht in die nächste, teurere Zone auszugreifen; solche Enden sind in `cheap_windows` mit `soft_end: true` markiert. Den Versatz zeigt das Attribut `jitter_offset_seconds`.
 
