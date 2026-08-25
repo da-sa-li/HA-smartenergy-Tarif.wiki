@@ -15,8 +15,8 @@ Diese Sätze gelten unabhängig vom Netzgebiet und sind in der Integration als d
 
 Für das bei der Einrichtung gewählte **Netzgebiet** werden die per-kWh-[Netzentgelte](https://www.e-control.at/industrie/strom/strompreis/systemnutzungsentgelte) auf **Netzebene 7** mit **Viertelstundenmessung (IME)** in der Tarifvariante **ohne Leistungsmessung** („nicht gemessene Leistung“) berücksichtigt:
 
-- **Netznutzungsentgelt-Arbeitspreis** (normal bzw. im SNAP-Fenster reduziert)
-- **Netzverlustentgelt** (konstant)
+*   **Netznutzungsentgelt-Arbeitspreis** (normal bzw. im SNAP-Fenster reduziert)
+*   **Netzverlustentgelt** (konstant)
 
 „Kein Netzgebiet“ lässt beide Positionen weg. Das korrekte Netzgebiet steht im **Netzzugangsvertrag** des Netzbetreibers.
 

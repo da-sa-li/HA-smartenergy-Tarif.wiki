@@ -26,12 +26,12 @@ Der `…_gesamtpreis_eur_kwh`-Sensor liefert den Preis bereits in **EUR/kWh**
 inkl. aller variablen Nebenkosten und eignet sich damit direkt als
 Preis-Entität fürs Energie-Dashboard:
 
-1. **Einstellungen → Dashboards → Energie** öffnen.
-2. Beim **Netzstromverbrauch** die verbrauchsmessende Entität wählen und
-   unter **Kosten** die Option **Entität mit aktuellem Preis verwenden**
-   aktivieren.
-3. Als Preis-Entität `sensor.smarttimes_strompreishelfer_gesamtpreis_eur_kwh`
-   (bzw. `smartcontrol_…`) auswählen.
+1.  **Einstellungen → Dashboards → Energie** öffnen.
+2.  Beim **Netzstromverbrauch** die verbrauchsmessende Entität wählen und
+    unter **Kosten** die Option **Entität mit aktuellem Preis verwenden**
+    aktivieren.
+3.  Als Preis-Entität `sensor.smarttimes_strompreishelfer_gesamtpreis_eur_kwh`
+    (bzw. `smartcontrol_…`) auswählen.
 
 So rechnet Home Assistant die tatsächlichen Stromkosten dynamisch mit dem
 jeweils gültigen Gesamtpreis ab.

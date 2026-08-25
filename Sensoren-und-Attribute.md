@@ -1,4 +1,4 @@
-> [!NOTE]
+> \[!NOTE]
 > Die Entitäts-IDs beginnen mit dem gewählten Tarif – `smarttimes_…` bzw. `smartcontrol_…`. Die Beispiele unten zeigen den smartTIMES-Fall.
 
 # Übersicht
@@ -34,7 +34,7 @@ Alle Preissensoren verwenden dieselbe Einheit (**EUR/kWh**) und sind damit unmit
 | `source_unit` | Einheit, in der die API liefert (`cent/kWh`) |
 | `vat_included` / `vat_rate` | Ob brutto gerechnet wird und der USt.-Satz |
 
-> [!NOTE]
+> \[!NOTE]
 > `prices_tomorrow` ist leer, solange die Preise für den nächsten Tag noch nicht veröffentlicht sind – laut API-Zusage ab 17 Uhr. Eine leere Liste bedeutet also nicht zwingend „keine Preise", sondern meist „noch nicht verfügbar".
 
 # Binary-Sensor „Günstige Stunde"
@@ -43,15 +43,15 @@ Dieser Sensor ist `on` während der **günstigsten Stunden des Tages nach Gesamt
 
 Die **Auswahllogik** (`cheap_mode`) legt fest, *wie* die günstigen Stunden bestimmt werden:
 
-- **Günstigste Einzelstunden** (`individual`, Standard): die billigsten Intervalle des Tages – sie dürfen über den Tag verteilt (zerteilt) sein. Geeignet für Verbraucher ohne feste Laufzeit (Boiler, Wallbox).
-- **Zusammenhängender Block** (`consecutive`): das günstigste *lückenlose* Zeitfenster aus `cheap_hours` „am Stück" – für Geräte, deren Laufzeit nicht unterbrochen werden darf (Waschmaschine, Geschirrspüler). Der Block wird bei Preisgleichstand **nie** verlängert: Die eingestellte Länge gilt hier immer exakt, denn genau dafür gibt es diese Betriebsart.
+*   **Günstigste Einzelstunden** (`individual`, Standard): die billigsten Intervalle des Tages – sie dürfen über den Tag verteilt (zerteilt) sein. Geeignet für Verbraucher ohne feste Laufzeit (Boiler, Wallbox).
+*   **Zusammenhängender Block** (`consecutive`): das günstigste *lückenlose* Zeitfenster aus `cheap_hours` „am Stück" – für Geräte, deren Laufzeit nicht unterbrochen werden darf (Waschmaschine, Geschirrspüler). Der Block wird bei Preisgleichstand **nie** verlängert: Die eingestellte Länge gilt hier immer exakt, denn genau dafür gibt es diese Betriebsart.
 
 ## Stundenzahl exakt einhalten (`exact_hours`)
 
 Kosten mehrere Intervalle genau so viel wie das teuerste noch ausgewählte, ist die Auswahl unter ihnen willkürlich. Diese Option legt fest, wie damit umgegangen wird – sie wirkt **nur** bei „Günstigste Einzelstunden".
 
-- **Eingeschaltet (Vorgabe seit 4.0.0):** Der Sensor liefert exakt die eingestellte Stundenzahl.
-- **Ausgeschaltet:** Alle preisgleichen Intervalle werden mitmarkiert. Der Sensor ist dann **länger an als eingestellt**, aber nie zu einem höheren Preis – alle zusätzlichen Intervalle liegen exakt auf dem Grenzpreis. Sinnvoll für selbstbegrenzende Verbraucher (Boiler mit Thermostat, Wallbox mit Ziel-Ladestand), die eine zusätzliche Gelegenheit zum selben Preis mitnehmen können.
+*   **Eingeschaltet (Vorgabe seit 4.0.0):** Der Sensor liefert exakt die eingestellte Stundenzahl.
+*   **Ausgeschaltet:** Alle preisgleichen Intervalle werden mitmarkiert. Der Sensor ist dann **länger an als eingestellt**, aber nie zu einem höheren Preis – alle zusätzlichen Intervalle liegen exakt auf dem Grenzpreis. Sinnvoll für selbstbegrenzende Verbraucher (Boiler mit Thermostat, Wallbox mit Ziel-Ladestand), die eine zusätzliche Gelegenheit zum selben Preis mitnehmen können.
 
 Wie stark sich das auswirkt, hängt am Tarif: **smartCONTROL** ist börsengekoppelt und hat pro Tag fast durchweg verschiedene Preise – die Erweiterung greift dort kaum. **smartTIMES** kennt als Zeittarif nur drei Preisstufen zu je 8 Stunden; mit ausgeschalteter Option liefert dort jede Einstellung zwischen 0,25 h und 8 h dieselben 8 Stunden, die Stundenzahl ist also praktisch wirkungslos.
 

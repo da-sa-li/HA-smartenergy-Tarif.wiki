@@ -6,15 +6,15 @@ Sie ruft ausschließlich die öffentliche Tarifpreis-API von smartENERGY ab – 
 
 Übertragen wird dabei nur, was jede Web-Anfrage zwangsläufig mit sich bringt:
 
-- IP-Adresse
-- User-Agent
-- Zeitpunkt der Anfrage
+*   IP-Adresse
+*   User-Agent
+*   Zeitpunkt der Anfrage
 
 # Was Home Assistant nicht verlässt
 
-- **Verbrauchsdaten** – die Integration liest keine Verbrauchswerte, sie stellt nur Preise bereit.
-- **Sensornamen** – frei vergebene Namen (z. B. „Boiler“, „Wallbox“) bleiben lokal.
-- **Gewähltes Netzgebiet** – wird nur lokal zur Berechnung der Netzentgelte verwendet.
+*   **Verbrauchsdaten** – die Integration liest keine Verbrauchswerte, sie stellt nur Preise bereit.
+*   **Sensornamen** – frei vergebene Namen (z. B. „Boiler“, „Wallbox“) bleiben lokal.
+*   **Gewähltes Netzgebiet** – wird nur lokal zur Berechnung der Netzentgelte verwendet.
 
 Nebenkosten, Gesamtpreis und die Auswahl der günstigen Stunden werden **vollständig lokal** in Home Assistant berechnet (siehe [Netzentgelte und Nebenkosten](Netzentgelte-und-Nebenkosten)). Es findet keine Übertragung an Drittserver statt, und die Integration erhebt **keine Telemetrie**, weder für den Maintainer, noch für smartENERGY.
 
